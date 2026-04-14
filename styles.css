@@ -1,0 +1,44 @@
+body {
+    background-image: url(moroccan-flower-dark.png);
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+    background-color: azure;
+}
+
+.list {
+    list-style-type: none;
+    justify-content: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.image {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-image: url(colin-watts-4lHG6iffBSY-unsplash.jpg);
+    background-size: cover;
+    min-height: 700px;
+    letter-spacing: 5px;
+    border-top: 10px;
+    border-bottom: 10px;
+    border-color: lightgoldenrodyellow;
+    text-transform: uppercase;
+}
+
+.header {
+    background-color: lightblue;
+}
+
+.main {
+    background-color: beige;
+    
+}
+
+.footer {
+    background-color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
